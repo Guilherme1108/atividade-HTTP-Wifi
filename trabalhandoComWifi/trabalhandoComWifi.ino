@@ -34,7 +34,7 @@ void setup() {
     Serial.println("\n✗ Falha na conexão!");
   }
 }
-
+ 
 void loop() {
   // Verifica conexão a cada 10 segundos
   if (WiFi.status() != WL_CONNECTED) {
